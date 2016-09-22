@@ -16,7 +16,7 @@ Sobre este proyecto habrá que realizar las siguientes modificaciones:
 
 ##Feature\#01 (Modificar coordenadas)
 
-En la clase Punto tendrá que dar la posibilidad de modificar las coordenadas del mismo de forma independiente, es decir, podrá modificarse solo _x_ o solo _y_ cada vez.
+En la clase Point tendrá que dar la posibilidad de modificar las coordenadas del mismo de forma independiente, es decir, podrá modificarse solo _x_ o solo _y_ cada vez.
 
 ##Feature\#02 (Nombre en mayúsculas)
 
