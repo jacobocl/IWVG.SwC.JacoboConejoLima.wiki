@@ -22,4 +22,4 @@ Crear un método `divide()` en la clase `Fraction` que devuelva el resultado (en
 
 ##Feature\#06 (Menor)
 
-Crear un método `smaller()` en la clase `Fraction` que, pasada otra fracción, indique si ésta es menor que la fracción que llama al método. Si la **fracción pasada es menor**, devolverá _true_ y, en caso contrario, _false_
+Crear un método `smaller()` en la clase `Fraction` que, pasada otra fracción, indique si ésta es menor que la fracción que llama al método. Si la **fracción pasada es menor**, devolverá _true_ y, en caso contrario, _false_.
