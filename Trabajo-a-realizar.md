@@ -1,5 +1,3 @@
-#Trabajo a realizar
-
 Sobre este proyecto habrá que realizar las siguientes modificaciones:
 
 ##Feature\#01 (Modificar coordenadas)
