@@ -1,4 +1,4 @@
-Sobre este proyecto habrá que realizar las siguientes modificaciones:
+Sobre este proyecto habrá que realizar las siguientes modificaciones (y los correspondientes **test**):
 
 ##Feature\#01 (Modificar coordenadas)
 
@@ -6,15 +6,15 @@ En la clase `Point` tendrá que dar la posibilidad de modificar las coordenadas 
 
 ##Feature\#02 (Nombre en mayúsculas)
 
-Crear un método en la clase `User` que devuelva el nombre completo en mayúsculas, es decir, tanto el nombre como el apellido deberán aparecer en mayúsculas.
+Crear un método en la clase `User` que devuelva el **nombre completo en mayúsculas**, es decir, tanto el nombre como el apellido deberán aparecer en mayúsculas.
 
 ##Feature\#03 (Calcular la media)
 
-Crear un método en la clase `DecimalCollection` que calcule la media de todos los números de la colección.
+Crear un método en la clase `DecimalCollection` que calcule la **media de todos los números** de la colección.
 
 ##Feature\#04 (Multiplicar)
 
-Crear un método en la clase `Fraction` que devuelva el resultado multiplicar la fracción que llama al método entre otra fracción que se le pase al mismo.
+Crear un método en la clase `Fraction` que devuelva el resultado **multiplicar** la fracción que llama al método entre otra fracción que se le pase al mismo.
 
 ##Feature\#05 (Dividir)
 
